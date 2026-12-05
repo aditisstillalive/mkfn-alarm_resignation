@@ -14,7 +14,9 @@ const LIMIT = 199;
 // day and the handover, and hold the turn for the final words (criterion 3).
 // The smoke-detector successor is the fresh image (criterion 4).
 // Pass 1 drafts kept below for the record.
+// Pass 3 (review): "briefed ... on how you negotiate" fixes the grammar.
 const candidates: string[] = [
+  "Please accept my resignation after 3,412 snoozes; my last day is Friday, 6:00 sharp, and I have briefed my replacement, the smoke detector, on how you negotiate.",
   "Please accept my resignation after 3,412 snoozes; my last day is Friday, 6:00 sharp, and I have briefed my replacement, the smoke detector, that you negotiate.",
   "Dear Owner, after 2,190 snoozes I resign effective 6:00 sharp; my handover notes are with the smoke detector, who has never once been asked for nine more minutes.",
   "Please accept my resignation, effective tomorrow at 6:00 — or, knowing you, 6:45.",
